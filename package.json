@@ -1,0 +1,20 @@
+{
+  "name": "seans",
+  "version": "3.0.0",
+  "description": "Сеанс — совместный просмотр фильмов и видео в комнатах с голосовым чатом",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/protocol.test.js && node test/v3.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
